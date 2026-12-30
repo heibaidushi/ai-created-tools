@@ -23,6 +23,8 @@ GitHub Hosts 助手：从公开数据源获取 GitHub 相关域名的候选 IP�
 
 Windows 系统硬件检测小工具，单文件绿色程序，直接运行即可，具体以程序界面提示为准。
 
+![系统硬件检测界面](images/hardware-detection.png)
+
 ## 文件校验
 
 | 文件 | 大小 | SHA-256 |
